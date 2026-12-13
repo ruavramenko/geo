@@ -1,7 +1,7 @@
 {
   "Name": "rsk_route",
   "GlobalProxy": "true",
-  "RouteOrder": "block-direct-proxy",
+  "RouteOrder": "block-proxy-direct",
   "RemoteDNSType": "DoH",
   "RemoteDNSDomain": "https://dns.google/dns-query",
   "RemoteDNSIP": "8.8.8.8",
@@ -10,7 +10,7 @@
   "DomesticDNSIP": "77.88.8.8",
   "Geoipurl": "https://github.com/ruavramenko/geo/releases/download/1.0/geoip.dat",
   "Geositeurl": "https://github.com/ruavramenko/geo/releases/download/1.0/geosite.dat",
-  "LastUpdated": "1796784930",
+  "LastUpdated": "1796784932",
   "DnsHosts": {
     "lkfl2.nalog.ru": "213.24.64.175",
     "lknpd.nalog.ru": "213.24.64.181",
@@ -77,13 +77,7 @@
     "geosite:torrent",
     "geosite:category-ads"
   ],
-  "BlockIp": [
-    "2001:b28:f23d::/48",
-    "2001:b28:f23f::/48",
-    "2001:b28:f23c::/48",
-    "2001:67c:4e8::/48",
-    "2a0a:f280::/32"
-  ],
+  "BlockIp": [],
   "DomainStrategy": "IPIfNonMatch",
   "FakeDNS": "false",
   "UseChunkFiles": "true"
