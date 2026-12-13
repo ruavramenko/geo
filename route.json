@@ -1,0 +1,90 @@
+{
+  "Name": "rsk_route",
+  "GlobalProxy": "true",
+  "RouteOrder": "block-proxy-direct",
+  "RemoteDNSType": "DoH",
+  "RemoteDNSDomain": "https://dns.google/dns-query",
+  "RemoteDNSIP": "8.8.8.8",
+  "DomesticDNSType": "DoH",
+  "DomesticDNSDomain": "https://dns.google/dns-query",
+  "DomesticDNSIP": "8.8.4.4",
+  "Geoipurl": "https://github.com/ruavramenko/geo/releases/download/1.0/geoip.dat",
+  "Geositeurl": "https://github.com/ruavramenko/geo/releases/download/1.0/geosite.dat",
+  "LastUpdated": "1796774929",
+  "DnsHosts": {
+    "lkfl2.nalog.ru": "213.24.64.175",
+    "lknpd.nalog.ru": "213.24.64.181",
+    "srv.a2nta.com": "94.156.117.41"
+  },
+  "DirectSites": [
+    "geosite:matrix-direct",
+    "domain:grnd.gg",
+    "domain:grnd.game",
+    "domain:grnd.media",
+    "domain:cdngrand.com",
+    "domain:cdngrand.co",
+    "domain:grand-mobile.servers4.pro",
+    "domain:grand-mobile-ru.servers4.pro",
+    "domain:applovin.com",
+    "domain:api.vk.com",
+    "domain:rtmp.youtube.com",
+    "domain:bluestacks.com",
+    "domain:bluestacks.cn",
+    "domain:bstk.me",
+    "domain:now.gg",
+    "domain:nowgg.me",
+    "domain:likee.video",
+    "domain:like.video",
+    "domain:likee.com",
+    "domain:likeevideo.com",
+    "domain:bigo.sg",
+    "domain:bigolive.tv",
+    "domain:bigo.tv",
+    "geosite:private",
+    "geosite:category-ru",
+    "geosite:whitelist",
+    "geosite:microsoft",
+    "geosite:apple",
+    "geosite:epicgames",
+    "geosite:riot",
+    "geosite:escapefromtarkov",
+    "geosite:steam",
+    "geosite:twitch",
+    "geosite:pinterest",
+    "geosite:faceit"
+  ],
+  "DirectIp": [
+    "geoip:matrix-direct",
+    "geoip:private",
+    "geoip:direct",
+    "94.156.117.41/32",
+    "212.41.6.16/32"
+  ],
+  "ProxySites": [
+    "geosite:google-play",
+    "geosite:github",
+    "geosite:twitch-ads",
+    "geosite:youtube",
+    "geosite:telegram",
+    "dns.google"
+  ],
+  "ProxyIp": [
+    "8.8.8.8",
+    "8.8.4.4"
+  ],
+  "BlockSites": [
+    "geosite:win-spy",
+    "geosite:torrent",
+    "geosite:category-ads"
+  ],
+  "BlockIp": [
+    "2001:b28:f23d::/48",
+    "2001:b28:f23f::/48",
+    "2001:b28:f23c::/48",
+    "2001:67c:4e8::/48",
+    "2a0a:f280::/32"
+  ],
+  "DomainStrategy": "IPIfNonMatch",
+  "FakeDNS": "false",
+  "UseChunkFiles": "true"
+}
